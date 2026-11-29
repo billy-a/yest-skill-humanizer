@@ -15,19 +15,19 @@ Tell: selain itu, penting untuk dicatat, secara keseluruhan.
 ## Example 2. Tell: "bukan hanya X, tapi Y"
 
 Before:
-"Studio Clip bukan hanya alat video, tapi juga solusi lengkap untuk semua kreator konten di Indonesia."
+"Alat ini bukan hanya editor dokumen, tapi juga solusi lengkap untuk semua tim produk di Indonesia."
 
 After:
-"Studio Clip adalah alat video. Kamu bisa membuat video 3D dengan AI, lalu memotongnya jadi klip pendek."
+"Alat ini adalah editor dokumen. Kamu bisa menulis spesifikasi produk, lalu langsung bagikan ke tim."
 
 Tell: bukan hanya X, tapi Y.
 
 ## Example 3. Tell: kalimat formal yang terlalu panjang
 
 Before:
-"Adapun dengan demikian, pengguna dapat menggunakan fitur tersebut untuk membuat video, oleh karena itu proses pembuatan konten menjadi lebih efisien dan efektif."
+"Adapun dengan demikian, pengguna dapat menggunakan fitur tersebut untuk mengirim laporan mingguan, oleh karena itu proses pelaporan menjadi lebih efisien dan efektif."
 
 After:
-"Kamu bisa pakai fitur ini untuk membuat video. Prosesnya jadi lebih cepat."
+"Kamu bisa pakai fitur ini untuk kirim laporan mingguan. Prosesnya jadi lebih cepat."
 
 Tell: adapun, dengan demikian, tersebut, oleh karena itu, kalimat terlalu panjang.
