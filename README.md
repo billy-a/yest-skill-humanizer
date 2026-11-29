@@ -1,36 +1,60 @@
-# Yest humanizer
+# Yest Humanizer
 
-A simple skill that makes AI-sounding text read like a person wrote it. It is made for Indonesian writing, for people who write in Bahasa Indonesia and mix in English words.
+A lightweight AI agent skill that makes AI-sounding text read like a person wrote it. Built for Indonesian and bilingual (Bahasa Indonesia + English) writing.
 
-Ini versi sederhana dari humanizer. Saya buat supaya gampang dipakai, dan supaya tulisan Indonesia tidak terdengar kaku seperti robot.
+Ini versi sederhana dari humanizer. Dibuat supaya gampang dipakai, dan supaya tulisan Bahasa Indonesia tidak terdengar kaku seperti robot atau template.
 
-## Who it is for
+## Who It Is For
 
-For anyone who writes in Bahasa Indonesia and wants the text to sound natural. You write with an AI agent, then you run this skill to clean the text up.
+- Anyone writing in Bahasa Indonesia (or mixing Indonesian + English) who wants AI drafts to sound natural and direct.
+- Teams and solo builders using AI coding/writing agents who want reliable prose cleanup without changing a single fact.
 
-Untuk kamu yang menulis dalam Bahasa Indonesia, lalu ingin hasilnya terdengar seperti orang biasa bicara, bukan seperti template.
+Untuk kamu yang menulis dalam Bahasa Indonesia, lalu ingin hasilnya terdengar seperti orang biasa bicara, bukan seperti template AI.
 
-## Credit
+## Install
 
-This skill is a simpler version of blader/humanizer, MIT license, https://github.com/blader/humanizer
+Works across AI agents that support the open `SKILL.md` Agent Skills standard (Antigravity, Claude Code, Cursor, Codex, Windsurf, OpenCode, and more).
 
-That skill has 26 rules. This one has 7 rules only. I kept the ones that matter most for Indonesian text.
+### Universal CLI (recommended)
 
-## How to use it, in 3 steps
+```bash
+npx skills add billy-a/yest-skill-humanizer
+```
 
-1. Read `SKILL.md` before you start.
-2. Paste your text, or point the skill at a file.
-3. Follow the 7 rules in order. Keep every fact, name, number, and link exactly as it was.
+### Manual Install by Agent
 
-Cara pakai: baca `SKILL.md`, lalu tempel teks kamu, atau tunjuk file yang mau diperbaiki. Ikuti 7 aturan di bawah ini.
+Clone or download this repository into your agent's skills directory:
+
+| Agent | Workspace Path | Global Path |
+| --- | --- | --- |
+| **Antigravity (`agy`) / Universal** | `.agents/skills/yest-humanizer/` | `~/.gemini/config/skills/yest-humanizer/` |
+| **Claude Code** | `.claude/skills/yest-humanizer/` | `~/.claude/skills/yest-humanizer/` |
+| **Cursor** | `.cursor/skills/yest-humanizer/` | `~/.cursor/skills/yest-humanizer/` |
+| **Other Agents** | Reference `SKILL.md` in your prompt | Paste or load `SKILL.md` directly |
+
+## How to Use (3 Steps)
+
+1. Load or reference `SKILL.md` in your agent.
+2. Paste your text or point the agent at a file.
+3. Ask the agent to humanize it using `yest-humanizer`—every fact, name, number, date, and link stays unchanged.
+
+Cara pakai: pasang skill ini (atau baca `SKILL.md`), lalu tempel teks kamu atau tunjuk file yang mau diperbaiki. Ikuti 7 aturan di dalam `SKILL.md`.
 
 ## Files
 
-- `SKILL.md`. The 7 rules, with short before and after examples.
-- `examples.md`. Three more short before and after examples in Bahasa Indonesia.
+- `SKILL.md` — The 7 core rules with Bahasa Indonesia and English before/after examples.
+- `examples.md` — Additional Bahasa Indonesia before/after rewrites.
+- `LICENSE` — MIT License.
 
-## What it does not do
+## What It Does Not Do
 
-It does not change what you said. It does not add facts, and it does not remove facts. It only changes how the text sounds.
+- It does not change what you said—no added facts, no removed facts. It only improves how the text reads.
+- It does not try to game AI detectors. It simply makes writing clearer and easier to read.
 
-It also does not try to trick AI detectors. It just makes the text easier to read.
+## Credit
+
+Inspired by and simplified from [blader/humanizer](https://github.com/blader/humanizer) (MIT License). That skill has 26 rules; this version distills the 7 rules that matter most for Indonesian writing.
+
+## License
+
+MIT © [Billy](https://github.com/billy-a)
