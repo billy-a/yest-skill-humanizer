@@ -68,7 +68,7 @@ After: "Saya buka aplikasi, pilih file, lalu kirim laporannya ke tim."
 
 ## Rule 6. Keep all facts, names, numbers, and links exactly
 
-If the text says Rp150.000, keep Rp150.000. If it says 12 Maret 2026, keep that date. If it mentions a person or product name like Rina, keep Rina. Change the style, never the facts.
+If the text has a price like [Price], keep [Price]. If it has a date like [Date], keep [Date]. If it mentions a person or product like [Name], keep [Name]. Change the style, never the facts.
 
 Before: "Promo diskon sebesar 25% ini berlaku hingga 12 Maret 2026 untuk paket Pro seharga Rp150.000."
 After: "Diskon 25% ini berlaku sampai 12 Maret 2026 untuk paket Pro seharga Rp150.000."
