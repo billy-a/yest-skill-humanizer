@@ -59,6 +59,11 @@ Contoh prompt singkat:
 
 Inspired by and simplified from [blader/humanizer](https://github.com/blader/humanizer) (MIT License). That skill has 26 rules; this version keeps the 7 rules that matter most for Indonesian and bilingual writing.
 
+## More Yest Skills
+
+- [yest-skill-adapter](https://github.com/billy-a/yest-skill-adapter): Audits third-party Agent Skills for security and license rules, then shrinks and compiles them to fit your project stack and coding agent.
+- [yest-skill-ui-blueprint](https://github.com/billy-a/yest-skill-ui-blueprint): Research-first per-app UI blueprints (`DESIGN.md` and `tokens.css`) with anti-slop and modern web guardrails.
+
 ## License
 
 MIT © [Billy](https://github.com/billy-a)
