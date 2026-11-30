@@ -103,10 +103,10 @@ After:
 ## Example 2. Bahasa Indonesia, social media caption
 
 Before:
-"Di era digital ini, produktivitas adalah kunci kesuksesan! 🚀 Aplikasi ini bukan hanya pencatat tugas, tapi juga solusi revolusioner untuk hidup Anda. ✨ Yuk mulai sekarang! #Produktivitas #Aplikasi #Teknologi #Sukses"
+"Di era digital ini, produktivitas adalah kunci kesuksesan! 🚀 Aplikasi catatan tugas ini hadir untuk membantu Anda melihat daftar kerjaan hari ini dengan lebih simpel. ✨ Yuk coba sekarang! #Produktivitas #Aplikasi #Teknologi #Sukses"
 
 After:
-"Baru nyoba mindahin daftar kerjaan ke aplikasi catatan yang lebih ringan. Ternyata enak juga kalau cuma lihat tugas hari ini tanpa banyak menu ribet."
+"Aplikasi catatan tugas ini bikin daftar kerjaan hari ini lebih simpel dilihat. Coba deh kalau butuh yang ringkas."
 
 ## Example 3. English, short
 

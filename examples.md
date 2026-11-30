@@ -48,15 +48,15 @@ Tell: opening klise "Di era digital ini", emoji di tiap bullet, tanda seru berle
 ## Example 5. Tell: komentar sosmed ala bot (Bahasa Indonesia & English)
 
 Before (Bahasa Indonesia):
-"Postingan yang sangat menginspirasi! Terima kasih banyak telah berbagi wawasan yang luar biasa mengenai topik ini. Semangat terus berkarya!"
+"Postingan yang sangat menginspirasi mengenai tips mengatur checklist harian! Terima kasih banyak telah berbagi wawasan yang luar biasa ini. Saya sangat terbantu dan akan segera menerapkannya. Semangat terus berkarya!"
 
 After (Bahasa Indonesia):
-"Baru sadar soal ini pas baca bagian akhirnya. Minggu lalu kejadian yang sama persis di proyek saya."
+"Makasih sudah share tips checklist hariannya. Membantu banget, nanti mau saya coba juga."
 
 Before (English):
-"Insightful post! Thank you for sharing this valuable perspective on developer productivity. Keep crushing it!"
+"Insightful post! Thank you for sharing this valuable perspective on developer checklists. It is truly helpful and I look forward to trying this approach with my team. Keep crushing it!"
 
 After (English):
-"This happened to me last week. Switching to a smaller checklist actually saved me an hour."
+"Thanks for sharing this take on developer checklists. Really helpful, I want to try this with my team."
 
-Tell: komentar generik ala bot ("sangat menginspirasi", "Insightful post!", "Keep crushing it!") tanpa reaksi spesifik ke isi post.
+Tell: pujian generik ala bot ("sangat menginspirasi", "Insightful post!", "Keep crushing it!"), kata terlalu formal, dan tanda seru berlebihan. Inti komentar tetap sama tanpa menambah fakta baru.
