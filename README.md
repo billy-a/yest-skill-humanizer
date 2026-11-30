@@ -1,15 +1,15 @@
 # Yest Humanizer
 
-A lightweight AI agent skill that makes AI-sounding text read like a person wrote it. Built for Indonesian and bilingual (Bahasa Indonesia + English) writing.
+A lightweight AI agent skill that makes writing sound like a real person wrote it. Built for Bahasa Indonesia and bilingual (Indonesian + English) text.
 
-Ini versi sederhana dari humanizer. Dibuat supaya gampang dipakai, dan supaya tulisan Bahasa Indonesia tidak terdengar kaku seperti robot atau template.
+Ini versi sederhana dari humanizer. Dibuat supaya gampang dipakai untuk caption sosmed, komentar, chat, email, UI copy, atau artikel supaya tidak terdengar kaku seperti robot atau template.
 
 ## Who It Is For
 
-- Anyone writing in Bahasa Indonesia (or mixing Indonesian + English) who wants AI drafts to sound natural and direct.
-- Teams and solo builders using AI coding or writing agents who want clean prose without changing a single fact.
+- Anyone writing or editing in Bahasa Indonesia (or mixing Indonesian + English) who wants drafts to sound natural and direct.
+- Builders, writers, and teams using AI agents for social posts, comments, UI micro-copy, or docs without changing a single fact.
 
-Untuk kamu yang menulis dalam Bahasa Indonesia, lalu ingin hasilnya terdengar seperti orang biasa bicara, bukan seperti template AI.
+Untuk kamu yang menulis dalam Bahasa Indonesia atau Inggris, lalu ingin hasilnya terdengar seperti orang biasa bicara, bukan seperti template AI.
 
 ## Install
 
@@ -27,33 +27,37 @@ Clone or download this repository into your agent's skills directory:
 
 | Agent | Workspace Path | Global Path |
 | --- | --- | --- |
-| **Antigravity (`agy`) / Universal** | `.agents/skills/yest-humanizer/` | `~/.gemini/config/skills/yest-humanizer/` |
+| **Antigravity (`agy`) / Universal** | `.agents/skills/yest-humanizer/` | `~/.agents/skills/yest-humanizer/` |
 | **Claude Code** | `.claude/skills/yest-humanizer/` | `~/.claude/skills/yest-humanizer/` |
 | **Cursor** | `.cursor/skills/yest-humanizer/` | `~/.cursor/skills/yest-humanizer/` |
 | **Other Agents** | Reference `SKILL.md` in your prompt | Paste or load `SKILL.md` directly |
 
 ## How to Use (3 Steps)
 
-1. Load or reference `SKILL.md` in your agent.
-2. Paste your text or point the agent at a file.
-3. Ask the agent to humanize it using `yest-humanizer`. Every fact, name, number, date, and link stays unchanged.
+1. Install this skill (or reference `SKILL.md` in your agent).
+2. Paste your draft, point to a file, or describe the short post or comment you want to write.
+3. Ask the agent to write or humanize it with `yest-humanizer`. Every fact, name, number, date, and link stays unchanged.
 
-Cara pakai: pasang skill ini (atau baca `SKILL.md`), lalu tempel teks kamu atau tunjuk file yang mau diperbaiki. Ikuti 7 aturan di dalam `SKILL.md`.
+Contoh prompt singkat:
+
+- "Tulis ulang paragraf ini biar santai, pakai yest-humanizer."
+- "Bikin caption Threads pendek tentang fitur baru ini pakai yest-humanizer."
 
 ## Files
 
 - `SKILL.md`: The 7 core rules with Bahasa Indonesia and English before and after examples.
-- `examples.md`: Additional Bahasa Indonesia before and after rewrites.
+- `examples.md`: Additional rewrites covering docs, social captions, and comments.
 - `LICENSE`: MIT License.
 
 ## What It Does Not Do
 
 - It does not change what you said. No added facts, no removed facts. It only improves how the text reads.
 - It does not try to game AI detectors. It simply makes writing clearer and easier to read.
+- It stays out of source code, JSON/YAML configs, and formal legal contracts.
 
 ## Credit
 
-Inspired by and simplified from [blader/humanizer](https://github.com/blader/humanizer) (MIT License). That skill has 26 rules; this version keeps the 7 rules that matter most for Indonesian writing.
+Inspired by and simplified from [blader/humanizer](https://github.com/blader/humanizer) (MIT License). That skill has 26 rules; this version keeps the 7 rules that matter most for Indonesian and bilingual writing.
 
 ## License
 
