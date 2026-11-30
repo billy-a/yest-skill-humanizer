@@ -61,7 +61,7 @@ Do not use "bukan hanya X, tapi Y" to inflate a simple point. Skip theatrical in
 
 ## Rule 4. Tulis seperti orang Indonesia bicara
 
-Use saya, kamu, or kita. Mix in English words when that is how people talk. For social captions, comments, or chats, keep it conversational and natural (words like sih, kok, deh, banget are fine when they fit the platform). Avoid stiff formal words when a simpler word works.
+Use saya, kamu, or kita. Mix in English words when that is how people talk. For social captions, comments, or chats, match the platform and the other person's tone: if they write politely, reply politely and naturally; if they write casually, match their casual tone (words like sih, kok, deh, banget are fine when they fit). Avoid stiff formal words when a simpler word works.
 
 - Avoid: tersebut, adapun, dengan demikian, oleh karena itu, dalam hal ini.
 - Use instead: ini, itu, jadi, karena, untuk ini.

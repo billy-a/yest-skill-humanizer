@@ -45,13 +45,19 @@ After:
 
 Tell: opening klise "Di era digital ini", emoji di tiap bullet, tanda seru berlebihan, dan hashtag spam.
 
-## Example 5. Tell: komentar sosmed ala bot (Bahasa Indonesia & English)
+## Example 5. Tell: komentar sosmed terlalu kaku (sesuaikan dengan platform dan nada post-nya)
 
 Before (Bahasa Indonesia):
-"Postingan yang sangat menginspirasi mengenai tips mengatur checklist harian! Terima kasih banyak telah berbagi wawasan yang luar biasa ini. Saya sangat terbantu dan akan segera menerapkannya. Semangat terus berkarya!"
+"Postingan yang sangat menginspirasi! Terima kasih banyak telah berbagi wawasan yang luar biasa mengenai topik ini. Semangat terus berkarya!"
 
-After (Bahasa Indonesia):
-"Makasih sudah share tips checklist hariannya. Membantu banget, nanti mau saya coba juga."
+After, santai / akrab (Instagram, TikTok, Threads, X):
+"Keren banget postingannya! Makasih udah sharing ya, ditunggu konten selanjutnya!"
+
+After, semi-formal (LinkedIn atau rekan kerja):
+"Setuju banget sama poin ini. Makasih udah berbagi insight-nya ya, sukses terus!"
+
+After, singkat dan hangat:
+"Suka banget sama pembahasannya. Sehat dan sukses terus ya buat karya-karya berikutnya!"
 
 Before (English):
 "Insightful post! Thank you for sharing this valuable perspective on developer checklists. It is truly helpful and I look forward to trying this approach with my team. Keep crushing it!"
@@ -59,4 +65,4 @@ Before (English):
 After (English):
 "Thanks for sharing this take on developer checklists. Really helpful, I want to try this with my team."
 
-Tell: pujian generik ala bot ("sangat menginspirasi", "Insightful post!", "Keep crushing it!"), kata terlalu formal, dan tanda seru berlebihan. Inti komentar tetap sama tanpa menambah fakta baru.
+Tell: pujian kaku ala template ("sangat menginspirasi", "berbagi wawasan yang luar biasa", "Insightful post!"). Inti komentar tetap sama, tinggal disesuaikan dengan platform atau nada caption orangnya (kalau dia sopan, balas sopan; kalau santai, balas santai).
