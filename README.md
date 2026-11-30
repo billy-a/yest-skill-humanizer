@@ -45,8 +45,8 @@ Contoh prompt singkat:
 
 ## Files
 
-- `SKILL.md`: The 7 core rules with Bahasa Indonesia and English before and after examples.
-- `examples.md`: Additional rewrites covering docs, social captions, and comments.
+- `SKILL.md`: The 7 general core rules plus a short section for social media captions and comments.
+- `examples.md`: Before and after rewrites split into Part 1 (General: AI responses, docs, copy) and Part 2 (Social Media: captions and comments).
 - `LICENSE`: MIT License.
 
 ## What It Does Not Do
